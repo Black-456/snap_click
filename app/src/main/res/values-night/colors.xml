@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#FF8A5C</color>
+    <color name="brand_dark">#FF6B35</color>
+    <color name="brand_soft">#3A2419</color>
+    <color name="bg">#141210</color>
+    <color name="surface">#1F1C19</color>
+    <color name="text_primary">#F2EDE7</color>
+    <color name="text_secondary">#B3ABA2</color>
+    <color name="outline">#38332E</color>
+    <color name="sev_low">#4CC27E</color>
+    <color name="sev_medium">#F0B23C</color>
+    <color name="sev_high">#F06A6A</color>
+    <color name="warn_bg">#3A2E14</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SnapFix</string>
+    <string name="tagline">Snap it. Understand it. Fix it.</string>
+    <string name="placeholder">Take a photo of something broken —\na leaking tap, an error screen, a sick plant…</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="note_hint">Add details (optional) — e.g. \"drips even when closed\"</string>
+    <string name="diagnose">Diagnose &amp; get fix guide</string>
+    <string name="continue_last">Continue last fix</string>
+    <string name="set_key">Gemini API key</string>
+    <string name="analyzing">Looking closely at your photo…</string>
+    <string name="tools_needed">What you\'ll need</string>
+    <string name="fix_steps">Fix checklist</string>
+    <string name="call_pro">When to call a professional</string>
+    <string name="pro_tip">Pro tip</string>
+    <string name="new_snap">Snap something else</string>
+</resources>
