@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SnapFix – Photo-to-Solution Helper (Android, Java)
 
 Two features, done well:
@@ -39,3 +40,6 @@ app/src/main/java/com/snapfix/app/
 - Speak the steps aloud with Android `TextToSpeech`
 - Hindi / Marathi output (add "Reply in Hindi" to the prompt)
 - "Ask a follow-up" button on a step that's unclear
+=======
+# snap_click
+>>>>>>> 396529846bc4e78a19c7ea3cd2f6a57e89d255e0
